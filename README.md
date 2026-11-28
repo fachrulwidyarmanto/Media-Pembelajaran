@@ -4,18 +4,19 @@ Media pembelajaran **IPS SMP/MTs kelas IX** untuk **SMP Negeri 6 Tasikmalaya**. 
 
 ## Menjalankan di Unity
 
-1. Ekstrak ZIP. Di Unity Hub, pilih **Add → Add project from disk**, lalu pilih folder `PerubahanSosialIPS` yang berisi `Assets`, `Packages`, dan `ProjectSettings`.
-2. Buka proyek dengan **Unity 6.0 LTS (6000.0.30f1)**. Tunggu impor pertama selesai.
-3. Pilih **Media IPS → Buka Scene Pembelajaran**, atau buka `Assets/Scenes/PerubahanSosial.unity` dari panel Project.
-4. Di tab Game, pilih ukuran mendatar, misalnya **1280 × 720**, lalu tekan **Play**. Gunakan tetikus untuk mencoba tombol, menyeret kartu, dan menggulir hasil. Di ponsel, gunakan sentuhan.
-5. Jika Unity membawa pengaturan input dari konfigurasi lokal, pastikan **Active Input Handling** menggunakan **Input Manager (Old)** atau **Both** di **Project Settings → Player**.
+1. Ekstrak ZIP ke folder baru. Di Unity Hub, pilih **Add → Add project from disk**, lalu pilih folder yang berisi `Assets`, `Packages`, dan `ProjectSettings`.
+2. Buka proyek dengan **Unity 6.0 LTS (6000.0.30f1)**. Tunggu impor aset selesai. Scene pembelajaran akan terbuka otomatis jika Unity menampilkan scene awal `Untitled` yang belum diubah.
+3. Pilih **Media IPS → Jalankan Aplikasi** di menu atas Unity. Beranda tampil di tab **Game** dalam Play Mode. Jika scene pembelajaran sudah terbuka, tombol **Play** memberikan hasil yang sama.
+4. Gunakan ukuran Game View mendatar, misalnya **1280 × 720**. Klik atau seret dengan tetikus untuk mencoba aplikasi. Pada ponsel, gunakan sentuhan.
+5. Jika pengaturan input proyek pernah diubah, atur **Active Input Handling** ke **Input Manager (Old)** atau **Both** di **Edit → Project Settings → Player**.
 
 ## Membuat APK Android
 
-1. Pada Unity Hub, tambahkan modul **Android Build Support**, **Android SDK & NDK Tools**, dan **OpenJDK** untuk versi Editor proyek.
-2. Di Unity Editor, buka **File → Build Profiles**, pilih Android, lalu aktifkan profil tersebut.
-3. Pilih **Media IPS → Bangun APK Android**. Menu ini menetapkan orientasi mendatar, Android minimum API 23, dan target ARMv7 serta ARM64. APK pengujian lokal ditulis ke `Builds/PerubahanSosialIPS.apk` jika build berhasil.
-4. Pasang APK di ponsel pengujian. Jika menggunakan Android Debug Bridge dan ponsel telah terhubung dengan USB debugging aktif, jalankan `adb install -r Builds/PerubahanSosialIPS.apk`.
+1. Di Unity Hub, buka **Installs → Unity 6000.0.30f1 → Add modules**. Pasang **Android Build Support** beserta **Android SDK & NDK Tools** dan **OpenJDK**.
+2. Keluar dari Play Mode, lalu pilih **Media IPS → Bangun APK Android**. Menu mengaktifkan target Android dan menunggu impor ulang jika diperlukan. Build menggunakan orientasi mendatar, Android minimum API 23, serta ARMv7 dan ARM64.
+3. Setelah build berhasil, Unity membuka lokasi `Builds/PerubahanSosialIPS.apk`. Gunakan APK tersebut untuk pengujian di ponsel. Jika memakai Android Debug Bridge dengan USB debugging aktif, jalankan `adb install -r Builds/PerubahanSosialIPS.apk`.
+
+Jika Unity melaporkan SDK, NDK, atau JDK belum ditemukan, periksa **Edit → Preferences → External Tools** dan gunakan perangkat Android yang dipasang bersama Unity. Buka **Window → General → Console** untuk membaca rincian apabila build gagal.
 
 Aplikasi memuat gambar, video, dan narasi dari aset lokal. Tombol **Buka PDF buku** pada halaman Sumber menggunakan internet.
 
