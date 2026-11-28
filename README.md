@@ -5,7 +5,7 @@ Media pembelajaran **IPS SMP/MTs kelas IX** untuk **SMP Negeri 6 Tasikmalaya**. 
 ## Menjalankan di Unity
 
 1. Ekstrak ZIP. Di Unity Hub, pilih **Add → Add project from disk**, lalu pilih folder `PerubahanSosialIPS` yang berisi `Assets`, `Packages`, dan `ProjectSettings`.
-2. Buka proyek dengan **Unity 6.0 LTS**. Versi yang ditetapkan dalam proyek adalah **6000.0.40f1**. Tunggu impor pertama selesai.
+2. Buka proyek dengan **Unity 6.0 LTS (6000.0.30f1)**. Tunggu impor pertama selesai.
 3. Pilih **Media IPS → Buka Scene Pembelajaran**, atau buka `Assets/Scenes/PerubahanSosial.unity` dari panel Project.
 4. Di tab Game, pilih ukuran mendatar, misalnya **1280 × 720**, lalu tekan **Play**. Gunakan tetikus untuk mencoba tombol, menyeret kartu, dan menggulir hasil. Di ponsel, gunakan sentuhan.
 5. Jika Unity membawa pengaturan input dari konfigurasi lokal, pastikan **Active Input Handling** menggunakan **Input Manager (Old)** atau **Both** di **Project Settings → Player**.
